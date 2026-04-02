@@ -303,6 +303,7 @@ Companies with tailored geospatial solutions for **specific industries** such as
 ### **8.6 Defense & Security Geospatial Intelligence**
 - **[Palantir](https://www.palantir.com/)** – Data integration and geospatial analytics for defense.  
 - **[HawkEye 360](https://www.he360.com/)** – RF signal geolocation and space-based intelligence.  
+- **[Phantom Tide](https://phantomtide.co.uk/)** – Hosted geospatial intelligence platform for maritime and airspace monitoring with real-time map-based workflows.  
 - **[Preligens](https://www.safran-group.com/companies/safran-ai)** – AI-powered geospatial intelligence.  
 - **[ICEYE](https://www.iceye.com/en-us/)** – SAR satellite provider with defense solutions.  
 - **[BlackSky](https://www.blacksky.com/)** – Real-time satellite monitoring for defense.  
