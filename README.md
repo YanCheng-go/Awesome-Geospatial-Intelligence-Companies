@@ -296,6 +296,7 @@ Companies with tailored geospatial solutions for **specific industries** such as
 - **[Iteris](https://www.iteris.com/)** – Smart mobility infrastructure and analytics.  
 - **[Moovit](https://moovit.com/)** – Public transit and urban mobility navigation.  
 - **[Kongsberg Geospatial](https://kongsberggeospatial.com/)** – Real-time geospatial systems for navigation.
+- **[MyCarTracks](https://mycartracks.com)** – Mainly app-based GPS vehicle tracking and automatic mileage tracking with route history, geofencing, mileage reports, and fleet visibility.
 - **[ooono](https://ooono.com/)** – Danish traffic alarm devices and apps.
 - **[TomTom](https://www.tomtom.com/)** – Navigation and real-time traffic services.
 - **[HERE Technologies](https://www.here.com/)** – Location-based services and mapping solutions.
